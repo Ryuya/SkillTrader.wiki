@@ -1,15 +1,15 @@
-Welcome to the SkillTrader wiki!
-概念
+
+## 概念
 
 - ユーザー DB:User　このサービスを使うなにかを学習しようとしているユーザー
 
 - スキル　DB:Skill (Photoshop,Laravel,Unity,AfterEffect,GAS,Excel,Blender...)
 
-- 学びたいスキル DB:WantSkill
+- 学びたいスキル DB:WantSkill(Photoshop,Laravel,Unity,AfterEffect,GAS,Excel,Blender...)
 
-- 教えれるスキル　DB:ProvideSkill
+- 教えれるスキル　DB:ProvideSkill(Photoshop,Laravel,Unity,AfterEffect,GAS,Excel,Blender...)
 
-- 一言 （自分が検索された時、表示される一言）　DB:hope_comment
+- 一言 （自分が検索された時、表示される一言）　DB:hope_comment　("Discord誰でも歓迎ですよろしくお願いいたします。")
 
 - 待ち合わせ場所　（マッチング後の待ち合わせ場所）　DB:meeting_url (Bizzme,Discord,Slack)
 
@@ -23,8 +23,6 @@ Welcome to the SkillTrader wiki!
 * 自分の学びたいスキルをもっている人を検索できる
 * 検索結果で表示される時に、自分のDiscordサーバーなどを待ち合わせ場所を貼り付けることができる。
 
-
-
 ### 仕様
 
 * Twitterでログインする
@@ -33,15 +31,15 @@ Welcome to the SkillTrader wiki!
     * プロフィールが作成されたら検索画面に飛ぶ
 *　検索画面で教えて欲しいスキルを入力し検索すると検索結果画面が表示される
 
-* 検索結果画面には、適合したスキルの持ち主の一覧が見える
+* 検索結果画面には、教えられるスキルを持っているUSERの一覧が見える 
   * 
 
-
-
-マッチング
-　　指定のスキル　(教えられる)を選択し一致している人を検索する
+* マッチング
+  * 指定のスキル　(教えられる)を選択し一致している人を検索する
 
 ### 今後やりたいこと
+* 学びたいスキルを一緒に学ぶ目的でマッチングさせたい。
+* 学んでいる最中のスキルをタイトルに作業放送したい。
 
 * 教えてもらいたいスキル（例えばTypeScript）などがある、これを複数人が望んでいるとき
   * メンターを募集できる　Discordサーバーなど待ち合わせ場所を作る
