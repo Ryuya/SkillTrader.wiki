@@ -8,11 +8,13 @@
 
 - 教えれるスキル　DB:ProvideSkill(Photoshop,Laravel,Unity,AfterEffect,GAS,Excel,Blender...)
 
-- 一言 （自分が検索された時、表示される一言）　DB:hope_comment　("Discord誰でも歓迎ですよろしくお願いいたします。")
+- プロフィール　検索結果に表示される内容
 
-- 待ち合わせ場所　（マッチング後の待ち合わせ場所）　DB:meeting_url (Bizzme,Discord,Slack)
+  - 一言 （自分が検索された時、表示される一言）　DB:hope_comment　("Discord誰でも歓迎ですよろしくお願いいたします。")
 
-- SNSアカウント （自己紹介が乗っているSNSアカウント）  （FaceBook,Twitter,Instagram）
+  - 待ち合わせ場所　（マッチング後の待ち合わせ場所）　DB:meeting_url (Bizzme,Discord,Slack)
+
+  - SNSアカウント （自己紹介が乗っているSNSアカウント）  （FaceBook,Twitter,Instagram）
 
 ## やりたいこと
 
